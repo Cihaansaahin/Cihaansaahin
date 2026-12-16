@@ -20,7 +20,7 @@
 
 ## 👋 Merhaba
 
-İstanbul'da yaşayan, **C# ve .NET** ekosisteminde backend ağırlıklı çalışan bir Yazılım Mühendisliği öğrencisiyim.
+İstanbul'da yaşayan, **C# ve .NET** ekosisteminde backend ağırlıklı çalışan bir Yazılım Mühendisliği mezunuyum.
 Katmanlı mimari, güvenli API tasarımı ve temiz kod üzerine uçtan uca projeler geliştiriyorum.
 
 - 🔭 Şu an: **ASP.NET Core Web API**, güvenlik (rate limiting, CSP, HMAC) ve test yazımı üzerine çalışıyorum
