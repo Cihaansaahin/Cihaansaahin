@@ -10,6 +10,7 @@
 
 <a href="https://www.linkedin.com/in/cihaansaahinn"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:cihaansaahin@gmail.com"><img src="https://img.shields.io/badge/E--posta-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://cihaansaahin.github.io"><img src="https://img.shields.io/badge/Portfolyo%20Sitesi-FFC21A?style=for-the-badge&logo=googlechrome&logoColor=0B1733" /></a>
 <a href="https://travelio.runasp.net"><img src="https://img.shields.io/badge/Canl%C4%B1%20Proje-Travelio-06b6d4?style=for-the-badge&logo=microsoftedge&logoColor=white" /></a>
 <img src="https://komarev.com/ghpvc/?username=Cihaansaahin&label=Profil%20G%C3%B6r%C3%BCnt%C3%BClenme&color=6d28d9&style=for-the-badge" />
 
@@ -19,7 +20,7 @@
 
 ## 👋 Merhaba
 
-İstanbul'da yaşayan, **C# ve .NET** ekosisteminde backend ağırlıklı çalışan bir Yazılım Mühendisliği mezunuyum.
+İstanbul'da yaşayan, **C# ve .NET** ekosisteminde backend ağırlıklı çalışan bir Yazılım Mühendisliği öğrencisiyim.
 Katmanlı mimari, güvenli API tasarımı ve temiz kod üzerine uçtan uca projeler geliştiriyorum.
 
 - 🔭 Şu an: **ASP.NET Core Web API**, güvenlik (rate limiting, CSP, HMAC) ve test yazımı üzerine çalışıyorum
